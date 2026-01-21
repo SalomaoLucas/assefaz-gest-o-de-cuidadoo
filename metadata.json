@@ -1,0 +1,9 @@
+{
+  "name": "Assefaz Care - Gestão de Linhas de Cuidado",
+  "description": "Plataforma de gestão de pacientes e linhas de cuidado para a operadora Assefaz, permitindo triagem por CID, monitoramento de exames e dashboards de risco.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
